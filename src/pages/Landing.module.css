@@ -1,0 +1,96 @@
+.page { position: relative; overflow: hidden; background: #000; }
+
+/* Hero */
+.hero { position: relative; min-height: 792px; display: flex; justify-content: center; padding: 323px 16px 80px; margin-top: -96px; }
+.pillarL, .pillarR { position: absolute; top: 121px; width: 362px; height: auto; pointer-events: none; }
+.pillarL { left: 40px; }
+.pillarR { right: 40px; transform: scaleX(-1); width: 361px; }
+.heroText { position: relative; z-index: 1; max-width: 768px; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 32px; }
+.heroText h1 { margin: 0; font-size: clamp(26px, 3.6vw, 40px); line-height: 1.4; letter-spacing: -1px; }
+.heroText p { margin: -16px 0 0; max-width: 634px; font-size: 16px; line-height: 26px; }
+
+/* Why */
+.why { max-width: 1240px; margin: 0 auto; padding: 0 16px; display: flex; flex-direction: column; align-items: center; gap: 65px; }
+.whyHead { width: 100%; display: flex; justify-content: space-between; align-items: center; gap: 48px; }
+.whyHead h2 { margin: 0; max-width: 610px; font-size: clamp(22px, 2.6vw, 32px); line-height: 50px; letter-spacing: -1px; color: var(--light); text-transform: uppercase; }
+.whyHead p { margin: 0; max-width: 406px; font-size: 16px; line-height: 26px; }
+.pillars { display: grid; grid-template-columns: repeat(3, minmax(0, 354px)); }
+.pillars article { padding: 40px; border-top: 1px solid var(--green-darker); display: flex; flex-direction: column; gap: 24px; min-height: 279px; }
+.pillars h3 { margin: 0 0 -16px; font-size: 18px; line-height: 30px; letter-spacing: -1px; }
+.pillars p { margin: 0; color: var(--light-hover); font-size: 14px; line-height: 26px; }
+.pillarHi {
+  border-left: 1px solid var(--green-darker); border-right: 1px solid var(--green-darker);
+  background: linear-gradient(179deg, rgba(69,85,18,.25) 0.7%, rgba(69,85,18,.2) 38%, rgba(69,85,18,.05) 74%, transparent 85%);
+}
+
+/* Shared section heads */
+.head { display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center; max-width: 587px; margin: 0 auto; }
+.head h2 { margin: 0; font-size: clamp(24px, 2.6vw, 32px); line-height: 50px; letter-spacing: -1px; color: var(--light); }
+.head p { margin: 0; max-width: 567px; font-size: 16px; line-height: 26px; letter-spacing: -.5px; }
+
+/* Features */
+.features { position: relative; padding: 140px 16px 120px; display: flex; flex-direction: column; align-items: center; gap: 65px; }
+.trailL, .trailR { position: absolute; top: 190px; width: 339px; height: 574px; object-fit: cover; pointer-events: none; }
+.trailL { left: 0; }
+.trailR { right: 0; transform: scaleX(-1); }
+.featureGrid { position: relative; display: grid; grid-template-columns: repeat(2, minmax(0, 357px)); column-gap: 50px; row-gap: 36px; max-width: 767px; }
+.feature { display: flex; gap: 20px; align-items: flex-start; }
+.badge { flex: none; padding: 4px; border-radius: 50px; background: var(--green-active); }
+.badge > span { display: grid; place-items: center; padding: 8px; border-radius: 50px; border: 1.5px solid #111310; }
+.feature h3 { margin: 0 0 8px; font-size: 18px; line-height: 30px; letter-spacing: -1px; }
+.feature p { margin: 0; color: var(--light-hover); font-size: 14px; line-height: 26px; }
+
+/* How it works */
+.how { padding: 60px 16px 160px; display: flex; flex-direction: column; align-items: center; gap: 65px; }
+.steps { position: relative; width: 100%; max-width: 809px; display: flex; flex-direction: column; gap: 80px; align-items: center; }
+.links { position: absolute; inset: 0; width: 100%; height: 100%; }
+.step { position: relative; display: flex; align-items: center; justify-content: space-between; width: 100%; }
+.step:nth-child(3) { width: 757px; max-width: 100%; }
+.step:nth-child(5) { width: 714px; max-width: 100%; }
+.flip { flex-direction: row-reverse; }
+.ring {
+  flex: none; width: 172px; height: 172px; border-radius: 50%; border: 1px solid var(--green);
+  display: grid; place-items: center; background: #000; color: #fff; position: relative; z-index: 1;
+}
+.stepText { position: relative; width: 286px; }
+.num {
+  position: absolute; left: -20px; top: -46px; z-index: 0;
+  font: 700 128px/1 var(--font-body); color: rgba(231,231,231,.12); letter-spacing: -1px; pointer-events: none;
+}
+.stepText h3, .stepText p { position: relative; }
+.stepText h3 { margin: 0 0 8px; font-size: 18px; line-height: 30px; letter-spacing: -1px; }
+.stepText p { margin: 0; color: var(--light-hover); font-size: 14px; line-height: 26px; }
+
+/* Footer */
+.footer { position: relative; min-height: 414px; padding-top: 172px; background: no-repeat top / 100% 412px; display: flex; flex-direction: column; gap: 60px; }
+.footLine { position: absolute; left: 0; top: 0; width: 100%; height: 120px; }
+.footInner { display: flex; justify-content: center; gap: clamp(32px, 24vw, 344px); padding: 0 16px; flex-wrap: wrap; }
+.footInner > div { display: flex; flex-direction: column; gap: 8px; }
+.footInner > div:first-child { width: 286px; gap: 12px; }
+.footInner .footLogo { color: var(--green); font-size: 48px; line-height: 56px; }
+.footInner h3 { margin: 0; font-size: 18px; line-height: 30px; letter-spacing: -1px; }
+.footInner p, .footInner a { margin: 0; color: var(--light-hover); font-size: 14px; line-height: 26px; }
+.footInner a:hover { color: var(--green); }
+.footBar { height: 22px; background: var(--green-hover); margin-top: auto; }
+
+@media (max-width: 1100px) {
+  .pillarL, .pillarR { width: 240px; opacity: .55; }
+  .trailL, .trailR { opacity: .5; }
+}
+@media (max-width: 860px) {
+  .hero { min-height: 560px; padding-top: 220px; }
+  .pillarL, .pillarR { width: 170px; top: 140px; opacity: .45; }
+  .whyHead { flex-direction: column; align-items: flex-start; gap: 16px; }
+  .whyHead h2 { line-height: 1.5; }
+  .pillars { grid-template-columns: minmax(0, 1fr); }
+  .pillars article { min-height: 0; }
+  .pillarHi { border-left: 0; border-right: 0; }
+  .featureGrid { grid-template-columns: minmax(0, 1fr); }
+  .trailL, .trailR { width: 200px; height: auto; }
+  .steps { gap: 40px; }
+  .links { display: none; }
+  .step, .flip { flex-direction: row; justify-content: flex-start; gap: 24px; }
+  .ring { width: 110px; height: 110px; }
+  .ring svg { width: 44px; height: 44px; }
+  .num { font-size: 88px; top: -30px; }
+}

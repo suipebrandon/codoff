@@ -1,0 +1,78 @@
+@import '@fontsource/montserrat/latin-400.css';
+@import '@fontsource/montserrat/latin-500.css';
+@import '@fontsource/montserrat/latin-600.css';
+@import '@fontsource/montserrat/latin-700.css';
+@import '@fontsource/rubik/latin-500.css';
+@import '@fontsource/orbitron/latin-700.css';
+@import '@fontsource/orbitron/latin-900.css';
+
+/*
+ * The Figma file uses "Aquire Bold" for display text. It is not on Google Fonts or npm,
+ * so Orbitron stands in. If Aquire is installed on the machine it is used; to ship it,
+ * add the font files to public/fonts and a matching src url() below.
+ */
+@font-face {
+  font-family: 'Aquire';
+  font-weight: 700;
+  src: local('Aquire Bold'), local('Aquire-Bold'), local('Aquire');
+}
+
+:root {
+  /* Foundation / Green, from the Figma variables */
+  --green: #c6f432;
+  --green-active: #9ec328;
+  --green-hover: #77921e;
+  --green-darker: #455512;
+  --green-ink: #0d0e0c;
+  --light: #e7e7e7;
+  --light-hover: #dbdcdb;
+  --light-active: #b5b6b5;
+  --muted: #bababa;
+  --panel: #121212;
+  --panel-2: #20221f;
+  --bg: #000;
+
+  --font-display: 'Aquire', 'Orbitron', system-ui, sans-serif;
+  --font-body: 'Montserrat', system-ui, sans-serif;
+  --font-ui: 'Rubik', 'Montserrat', system-ui, sans-serif;
+
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; min-width: 0; }
+html, body, #root { height: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: #fff;
+  font: 400 16px/1.6 var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+}
+button { font: inherit; color: inherit; cursor: pointer; }
+button:disabled { cursor: not-allowed; }
+a { color: inherit; text-decoration: none; }
+:focus-visible { outline: 2px solid var(--green); outline-offset: 2px; }
+.display {
+  font-family: var(--font-display);
+  font-weight: 700;
+  text-transform: uppercase;
+}
+.accent { color: var(--green); }
+
+/* Shared buttons (Figma component: button-secondary) */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 8px 16px; border-radius: 20px; border: 1px solid var(--green);
+  font: 500 14px/20px var(--font-ui); white-space: nowrap;
+  transition: background .15s, color .15s, border-color .15s;
+}
+.btn-solid { background: var(--green); color: var(--green-ink); }
+.btn-solid:hover { background: var(--green-active); border-color: var(--green-active); }
+.btn-outline { background: transparent; color: var(--green); }
+.btn-outline:hover { background: rgba(198, 244, 50, .1); }
+.btn:disabled { opacity: .5; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
