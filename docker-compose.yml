@@ -1,0 +1,22 @@
+services:
+  web:
+    build: .
+    ports:
+      - "3000:3000"
+    volumes:
+      # Syncs your local code into the container for live hot-reloading
+      - .:/app
+      # Prevents your local node_modules from overwriting the container's version
+      - /app/node_modules
+    environment:
+      - NODE_ENV=development
+
+  # Optional: A local PostgreSQL database for testing
+  db:
+    image: postgres:16-alpine
+    ports:
+      - "5432:5432"
+    environment:
+      POSTGRES_USER: devuser
+      POSTGRES_PASSWORD: devpassword
+      POSTGRES_DB: myapp_dev
